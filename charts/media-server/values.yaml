@@ -25,14 +25,14 @@ gluetun:
 samba:
   image: ghcr.io/dockur/samba:4.23.10@sha256:404f91bdf317d390241a41165579cd25199f34171b44677d877c75dc40184042 # {"$imagepolicy": "media-server:samba"}
 sonarr:
-  image: ghcr.io/home-operations/sonarr:4.0.20@sha256:1f19eb5e0f421418c1a956bbe01310a0141423afe28bd9a4b1dcb8629ff2bce2 # {"$imagepolicy": "media-server:sonarr"}
+  image: ghcr.io/home-operations/sonarr:5.0.0@sha256:ec7797f30e65cc411fba6768ed575337a5787de7d06c382173df610f2d23a317 # {"$imagepolicy": "media-server:sonarr"}
 tailscale:
   image: docker.io/tailscale/tailscale:v1.104.7@sha256:72c1e19e0aedca96b8533bbb0b4368564410ff20b17e53b804eb6c1f04a31be4 # {"$imagepolicy": "media-server:tailscale"}
 prowlarr:
   image: ghcr.io/home-operations/prowlarr:3.1.0@sha256:15b68a6e69f893a3ede6fed405594d3f5d9e9d13648246a0fefbafe4fd7f595b # {"$imagepolicy": "media-server:prowlarr"}
   webUiPort: 9696
 radarr:
-  image: ghcr.io/home-operations/radarr:6.4.4@sha256:1902ad2c08e9bac276ff9a1429af2eaa2f3c635a51f138f1b3eb734995171537 # {"$imagepolicy": "media-server:radarr"}
+  image: ghcr.io/home-operations/radarr:7.1.0@sha256:d259bde2be6b1997c1832cf981d50017f919b305ed3dc9ce445c4661956553f3 # {"$imagepolicy": "media-server:radarr"}
 # amstram (Gram recipe reader). No semver tags published yet, so the image is pinned by digest, not image-automated.
 amstram:
   image: ghcr.io/almarzn/amstram:sha-7df7d8b@sha256:f66ebc3943d5f8e82d023b98a2b4c30b11c2cc1302ce2a13df9ae54bc0d46eeb
