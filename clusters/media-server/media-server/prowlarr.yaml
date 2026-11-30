@@ -21,4 +21,4 @@ spec:
   # no filterTags (non-linuxserver image)
   policy:
     semver:
-      range: '^2.0.3'
+      range: '^3.0.0'

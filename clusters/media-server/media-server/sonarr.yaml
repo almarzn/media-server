@@ -21,4 +21,4 @@ spec:
   policy:
     semver:
       # anchored to the current chart version you provided:
-      range: '^4.0.15'
+      range: '^5.0.0'
