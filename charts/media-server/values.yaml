@@ -13,7 +13,7 @@ global:
   downloadsMount: /downloads
 # Plex Media Server
 plex:
-  image: ghcr.io/home-operations/plex:1.43.5@sha256:06ef0fc23e9af9bbaf284c3f27972f94e703d13d6f745edeb6818fcbebf6c673 # {"$imagepolicy": "media-server:plex"}
+  image: ghcr.io/home-operations/plex:1.43.6@sha256:afd4533e19711e14c95f2f39d2fefe73076e4959a130f8bde8bbb048e2ad2821 # {"$imagepolicy": "media-server:plex"}
   advertiseIp: invalid
 qbittorrent:
   image: ghcr.io/linuxserver/qbittorrent:5.3.1_v2.1.3-ls491@sha256:bed7ec2b4268d7a904c864440a78c18ecc53e6b7e054413e9d1c99afb8c7f163 # {"$imagepolicy": "media-server:qbittorrent"}
