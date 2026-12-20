@@ -19,7 +19,7 @@ qbittorrent:
   image: ghcr.io/linuxserver/qbittorrent:5.3.1_v2.1.3-ls494@sha256:28815c59056685ecaa8a5daa56c632912093f834268f29763bb51c48600167fc # {"$imagepolicy": "media-server:qbittorrent"}
   webUiPort: 13000
 qui:
-  image: ghcr.io/almarzn/qui:develop@sha256:c50f30fe5c1499eefdbf0134741be6e088be89a6276edea5dfa9103b6ba07b61 # {"$imagepolicy": "media-server:qui"}
+  image: ghcr.io/almarzn/qui:develop@sha256:48b2d01bea39835ca5f9debb94ee457c712f79e12e3d29be4b552409d52d0ecd # {"$imagepolicy": "media-server:qui"}
 gluetun:
   image: qmcgaw/gluetun:3.41.4-rc2@sha256:988620c7af8ca65dfd88e018d7dd0b7a7cae1423029462a136b4d8e6cf83f446 # {"$imagepolicy": "media-server:gluetun"}
 samba:
