@@ -25,7 +25,7 @@ gluetun:
 samba:
   image: ghcr.io/dockur/samba:4.23.10@sha256:404f91bdf317d390241a41165579cd25199f34171b44677d877c75dc40184042 # {"$imagepolicy": "media-server:samba"}
 sonarr:
-  image: ghcr.io/home-operations/sonarr:5.0.0@sha256:921745682cc184349373b740a146596adb6289e3a17377cdacccebaa49f8eab0 # {"$imagepolicy": "media-server:sonarr"}
+  image: ghcr.io/home-operations/sonarr:5.0.0@sha256:fe7ae20ae8230a13bf1cc6998cc322fbbc7c58b1fb898bf73e8beda7c98f8843 # {"$imagepolicy": "media-server:sonarr"}
 tailscale:
   image: docker.io/tailscale/tailscale:v1.106.6@sha256:b6f00ab1c0a8423591e587847c58ac21f64c043fc644a161a7f85791dbd94f45 # {"$imagepolicy": "media-server:tailscale"}
 prowlarr:
