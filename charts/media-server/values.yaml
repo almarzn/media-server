@@ -32,7 +32,7 @@ prowlarr:
   image: ghcr.io/home-operations/prowlarr:3.2.1@sha256:7c632a95c5a5d131c7df5a448eb022b7d4c0634836bea2196efae24fbdce16dc # {"$imagepolicy": "media-server:prowlarr"}
   webUiPort: 9696
 radarr:
-  image: ghcr.io/home-operations/radarr:7.1.1@sha256:413f77b7d1620fab6cf6910f1872d86326d0f18bb6eef9c5c98cdbb497670a2c # {"$imagepolicy": "media-server:radarr"}
+  image: ghcr.io/home-operations/radarr:7.1.2@sha256:ea10683a300bada07014f0aced845487aeef8b0956e179b9a183bcfcb7c9ef73 # {"$imagepolicy": "media-server:radarr"}
 # amstram (Gram recipe reader). No semver tags published yet, so the image is pinned by digest, not image-automated.
 amstram:
   image: ghcr.io/almarzn/amstram:sha-7df7d8b@sha256:f66ebc3943d5f8e82d023b98a2b4c30b11c2cc1302ce2a13df9ae54bc0d46eeb
