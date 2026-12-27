@@ -23,7 +23,7 @@ qui:
 gluetun:
   image: qmcgaw/gluetun:3.41.4-rc2@sha256:988620c7af8ca65dfd88e018d7dd0b7a7cae1423029462a136b4d8e6cf83f446 # {"$imagepolicy": "media-server:gluetun"}
 samba:
-  image: ghcr.io/dockur/samba:4.23.10@sha256:404f91bdf317d390241a41165579cd25199f34171b44677d877c75dc40184042 # {"$imagepolicy": "media-server:samba"}
+  image: ghcr.io/dockur/samba:4.25.4@sha256:ae1d2dc67d3d294aca50a54cba56f9a3b0bd3417089b006432b2bcb934673d93 # {"$imagepolicy": "media-server:samba"}
 sonarr:
   image: ghcr.io/home-operations/sonarr:5.0.0@sha256:fe7ae20ae8230a13bf1cc6998cc322fbbc7c58b1fb898bf73e8beda7c98f8843 # {"$imagepolicy": "media-server:sonarr"}
 tailscale:
